@@ -1,0 +1,14 @@
+Cloud computing is the delivery of computing services—including storage, databases, networking, software, and analytics—over the internet ("the cloud") on a pay-as-you-go basis. Instead of owning and managing physical servers, users access on-demand resources from a remote data center owned by a cloud provider, which allows for greater flexibility, scalability, and cost efficiency.  
+How it works
+Internet access: Cloud computing allows users to access data and applications from almost any device with an internet connection, rather than being tied to a local hard drive. 
+On-demand resources: Cloud providers offer a pool of shared, on-demand computing resources, including servers, storage, and networking. 
+Pay-per-use: Users typically pay only for the services they use, which can significantly lower operating costs compared to buying and maintaining their own hardware. 
+Remote management: Cloud providers manage the physical data centers and infrastructure, freeing users from the burden of managing their own physical resources. 
+Key service models
+Infrastructure as a Service (IaaS): Offers basic computing infrastructure, like virtual machines and storage, to users. 
+Platform as a Service (PaaS): Provides an environment for developing, running, and managing applications without having to build the underlying infrastructure. 
+Software as a Service (SaaS): Delivers applications directly to users over the internet, such as streaming services like Netflix or productivity suites like Microsoft Office 365. 
+Types of cloud deployment
+Public cloud: Services are available to the general public over the internet and are owned by a third-party provider. 
+Private cloud: Infrastructure is dedicated to a single organization, which can manage it themselves or have a third party do so. 
+Hybrid cloud: Combines both public and private clouds, allowing data and applications to be shared between them. 
